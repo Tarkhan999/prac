@@ -1,0 +1,33 @@
+#header-up{
+    height: 70px;
+    background-color:rgb(117, 99, 99);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#header-up .logo a  img{
+    width: 200px;
+    height: 50px;
+}
+#header-up nav{
+
+}
+#header-up nav ul{
+list-style: none;
+display: flex;
+
+margin-right: 30px;
+}
+#header-up nav ul li{
+margin-left:20px;
+
+}
+#header-up nav ul li a{
+color: azure;
+text-decoration: none;
+font-size: 20px;
+transition: all 0.7s; 
+}
+#header-up nav ul li a:hover{
+    color: black;
+}
